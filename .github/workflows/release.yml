@@ -78,7 +78,7 @@ jobs:
           cd artifacts
           sha256sum -- *.tar.gz > checksums.txt
 
-      - uses: softprops/action-gh-release@v3.0.4 # zizmor: ignore[superfluous-actions] publishing is left as is by the CI hardening; moving to `gh release create` is a separate change
+      - uses: softprops/action-gh-release@v3.1.1 # zizmor: ignore[superfluous-actions] publishing is left as is by the CI hardening; moving to `gh release create` is a separate change
         with:
           files: |
             artifacts/*.tar.gz
